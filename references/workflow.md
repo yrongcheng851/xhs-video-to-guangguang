@@ -47,7 +47,7 @@ crop=W-L-R:H:L:0 → scale=1080:-2 → 中心 crop=1080:1440
 
 ## 批量发布器的实现约束
 
-改动内置 `scripts/publisher/batch_publish.py` 时不要回退这些：
+改动内置 `scripts/batch_publish.py` 时不要回退这些：
 
 - 批量 iframe 被平台写死 `height:0`，必须撑到 1500px 编辑表单才可见；但**祖先容器不能强制 `overflow:visible`**，否则整条滚动链失效。只在祖先高度真的是 0 时补 `min-height`，保留原生 overflow。
 - 挂品弹窗的商品列表按 iframe 的 `100vh` 算高度，超出真实屏幕且被 `overflow:hidden` 锁住 → 列表滚不动、下面的商品选不到。`install_dialog_scroll_fix()` 用 MutationObserver 监听弹窗出现，只把商品卡片所在的那一个溢出容器改成可滚。**绝不能动弹窗本体、footer、按钮**（曾把弹窗整体压高度、遍历所有后代改样式，结果裁掉了底部「确定」按钮，挂品功能全废）。高度按外层真实视口算（`page.evaluate(window.innerHeight)`）。

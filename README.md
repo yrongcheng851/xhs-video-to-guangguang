@@ -32,7 +32,7 @@
 |---|---|---|
 | Python 3.9+ | 运行脚本 | python.org |
 | `video-auto-edit` | 下载、去片尾卡、转 3:4 | 本作者另一个仓库 |
-| 发布器 | 千牛光合平台半自动填表、挂品弹窗滚动修复 | **已内置**在 `scripts/publisher/`，无需另装 |
+| 发布器 | 千牛光合平台半自动填表、挂品弹窗滚动修复 | **已内置**在 `scripts/`，无需另装 |
 | pip 包 | requests, numpy, imageio-ffmpeg, playwright, pillow | `pip install -r requirements.txt` |
 
 不需要系统 ffmpeg（`imageio-ffmpeg` 自带）。
@@ -98,10 +98,9 @@ xhs-video-to-guangguang/
 │   ├── config.py               # 配置读写
 │   ├── run_flow.py             # 端到端总控
 │   ├── check_blackbars.py      # 黑边检测
-│   └── publisher/              # 内置发布器（无需另装 qianniu-publish）
-│       ├── batch_publish.py    # 批量填表、停在发布前
-│       ├── publish_qianniu.py  # 登录态 / 上传 / 封面
-│       └── shop_config.py      # 店铺话题配置
+│   ├── batch_publish.py        # 内置发布器：批量填表、停在发布前
+│   ├── publish_qianniu.py      # 内置发布器：登录态 / 上传 / 封面
+│   └── shop_config.py          # 内置发布器：店铺话题配置
 ├── references/
 │   ├── workflow.md             # 流程详解与踩坑
 │   └── troubleshooting.md      # 故障处理

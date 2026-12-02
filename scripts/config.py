@@ -14,7 +14,7 @@ CONFIG_NAME = "config.json"
 DEFAULT_PATH = Path.home() / ".xhs-video-to-guangguang" / CONFIG_NAME
 
 # 包内自带的发布器（修复了挂品弹窗滚动，别人装包即用）
-BUNDLED_PUBLISHER = Path(__file__).resolve().parent / "publisher" / "batch_publish.py"
+BUNDLED_PUBLISHER = Path(__file__).resolve().parent / "batch_publish.py"
 
 # 环境变量覆盖（CI/无交互场景用）
 ENV_VARS = {
