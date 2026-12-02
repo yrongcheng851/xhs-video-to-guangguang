@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# 本地配置（含个人路径与店铺信息，绝不入库）
+config.json
+.xhs-video-to-guangguang/
+
+# 运行时产物
+videos/
+publish_tmp/
+manifest_*.json
+*_ready_*.png
+*_missing_*.png

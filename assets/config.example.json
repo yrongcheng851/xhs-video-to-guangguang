@@ -1,0 +1,23 @@
+{
+  "work_dir": "/path/to/your/output",
+  "video_pipeline": "/path/to/video-auto-edit/scripts/pipeline.py",
+  "publish_script": "（留空=用技能包内置的 batch_publish.py，已修复挂品弹窗滚动；想换自己的版本才填路径）",
+  "python_bin": "",
+  "cookies": "",
+  "qnp_shops_root": "（可选）发布器店铺根目录，留空则用 ~/xhs-video-to-guangguang/qianniu-work/shops",
+  "shops": {
+    "示例店铺A": {
+      "topics": ["示例固定话题一"],
+      "video_dir": "/path/to/output/videos/示例店铺A"
+    },
+    "示例店铺B": {
+      "topics": ["示例固定话题二"],
+      "video_dir": "/path/to/output/videos/示例店铺B"
+    }
+  },
+  "settings": {
+    "hold_seconds": 0,
+    "title_max_len": 20,
+    "auto_goods": false
+  }
+}
