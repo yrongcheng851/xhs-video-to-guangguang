@@ -1,8 +1,12 @@
 ---
 name: xhs-video-to-guangguang
+display_name: 小红书视频搬运至淘宝逛逛
+display_name_en: XHS Video to Taobao Guangguang
 description: 小红书视频搬运至淘宝逛逛。把小红书/抖音分享链接批量整理成淘宝逛逛可发的 3:4 竖屏成片，并半自动预发布到千牛光合平台。接收链接后自动完成逐条剪辑（去片尾卡、等比裁剪、保留原声）、黑边与水印位置质检、中文名副本、生成 manifest、批量填好标题正文话题封面并停在发布前。This skill should be used when the user provides 小红书/抖音 links and asks to 剪辑、去水印、转 3:4、发逛逛、批量发布、或做成逛逛素材，especially for e-commerce shops publishing short videos to Taobao Guangguang.
+description_zh: 小红书视频搬运至淘宝逛逛。把小红书/抖音分享链接批量整理成淘宝逛逛可发的 3:4 竖屏成片，并半自动预发布到千牛光合平台；自动完成剪辑、黑边与水印质检、中文名副本、生成 manifest、填好标题正文话题封面，并停在发布前等待人工确认。
+description_en: Turn Xiaohongshu or Douyin share links into 3:4 vertical videos ready for Taobao Guangguang. The workflow handles editing, black-bar and watermark checks, Chinese filenames, manifests, draft filling, and stops right before publishing for manual confirmation.
 agent_created: true
-version: 1.2.0
+version: 1.2.1
 ---
 
 # 小红书链接 → 淘宝逛逛批量预发布
